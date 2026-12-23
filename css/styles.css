@@ -5,7 +5,7 @@
   --ink: #1b2622;
   --muted: #52605a;
   --line: #c5cec5;
-  --maple: #f0bd57;
+  --maple: #d98e2b;
   --bark: #24160d;
   --header: 4.25rem;
   --slab: Rockwell, "Rockwell Nova", "Roboto Slab", "Sitka Heading", serif;
@@ -71,8 +71,6 @@ main > .intro, main > .page-title {
 }
 main > .intro { padding-bottom: 8rem; }
 .intro p { font-weight: 600; }
-.intro .button { background: var(--pine); color: var(--ash); }
-.intro .button:hover { background: var(--pine-deep); }
 .intro { display: grid; gap: 2.5rem 3rem; align-items: center; }
 .intro img { height: auto; max-width: 30rem; }
 @media (min-width: 800px) { .intro { grid-template-columns: 3fr 2fr; } }
@@ -85,10 +83,10 @@ main > .page-title { padding-bottom: clamp(2rem, 4vw, 3rem); }
 
 .button {
   display: inline-block; padding: .75rem 1.4rem;
-  background: var(--maple); color: var(--pine-deep);
+  background: var(--maple); color: var(--bark);
   font-weight: 600; text-decoration: none;
 }
-.button:hover { background: #ffd27a; }
+.button:hover { background: #e9a549; }
 .status { color: var(--muted); }
 
 /* Slideshow */
