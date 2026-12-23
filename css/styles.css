@@ -8,7 +8,9 @@
   --bark: #24160d;
   --header: 4.25rem;
   --slab: Rockwell, "Rockwell Nova", "Roboto Slab", "Sitka Heading", serif;
-  --gutter: clamp(1.25rem, 5vw, 4rem);
+  /* Side margins: content stays centered and at most 66rem wide; backgrounds run full width */
+  --edge: clamp(1.25rem, 2.5vw, 2.5rem); /* menu button and small logo sit near the page edge */
+  --gutter: max(clamp(1.25rem, 7vw, 6rem), (100% - 66rem) / 2);
 }
 
 * { box-sizing: border-box; }
@@ -40,7 +42,7 @@ p { margin: 0 0 1rem; max-width: 62ch; }
   /* Sits on top of the wood in the first section of each page */
   position: absolute; inset: 0 0 auto; z-index: 10;
   display: flex; align-items: center; justify-content: space-between;
-  padding: .75rem var(--gutter);
+  padding: .75rem var(--edge);
   color: var(--bark);
 }
 .brand img { width: auto; height: 44px; }
@@ -54,11 +56,11 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 .menu-button[aria-expanded="true"] span:nth-child(2) { transform: scaleX(0); }
 .menu-button[aria-expanded="true"] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
 .site-menu {
-  position: absolute; top: 100%; right: 0;
-  display: grid; width: min(100%, 20rem);
+  position: absolute; top: 100%; right: var(--edge);
+  display: grid; width: min(100% - 2.5rem, 18rem);
   background: var(--bark); color: var(--cream);
 }
-.site-menu a { padding: 1rem var(--gutter) 1rem 1.5rem; font-size: 1.125rem; text-decoration: none; }
+.site-menu a { padding: 1rem 1.5rem; font-size: 1.125rem; text-decoration: none; }
 .site-menu a:hover { background: var(--walnut); }
 .site-menu a[aria-current] { box-shadow: inset 5px 0 var(--maple); }
 
@@ -130,6 +132,13 @@ h2 + .gallery { margin-top: 1.5rem; }
 .viewer img { max-height: 65vh; object-fit: contain; background: var(--bark); }
 .viewer-text { padding: 1.25rem; }
 .viewer-text p { margin: .5rem 0 1rem; }
+
+/* Hershey */
+section + #hershey { border-top: 1px solid var(--line); }
+.supervisor { display: grid; gap: 1.5rem; align-items: center; }
+.supervisor img { height: auto; }
+.supervisor h3 { margin: 0 0 .5rem; font: 700 1.1875rem var(--slab); }
+@media (min-width: 640px) { .supervisor { grid-template-columns: 1fr 1fr; } }
 
 .site-footer {
   display: flex; justify-content: space-between; gap: 1rem;
