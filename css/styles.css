@@ -1,10 +1,9 @@
 :root {
-  --pine: #18382f;
-  --pine-deep: #10271f;
-  --ash: #eef1ea;
-  --ink: #1b2622;
-  --muted: #52605a;
-  --line: #c5cec5;
+  --walnut: #4a3020;
+  --cream: #faf6ef;
+  --ink: #2b1e15;
+  --muted: #6b5747;
+  --line: #dccdb8;
   --maple: #d98e2b;
   --bark: #24160d;
   --header: 4.25rem;
@@ -18,7 +17,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--ash);
+  background: var(--cream);
   color: var(--ink);
   font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif;
 }
@@ -26,7 +25,7 @@ body {
 img { display: block; width: 100%; }
 a { color: inherit; text-underline-offset: .2em; }
 button { font: inherit; color: inherit; cursor: pointer; }
-:focus-visible { outline: 3px solid var(--maple); outline-offset: 3px; box-shadow: 0 0 0 3px var(--pine-deep); }
+:focus-visible { outline: 3px solid var(--maple); outline-offset: 3px; box-shadow: 0 0 0 3px var(--bark); }
 
 h1, h2 { font-family: var(--slab); line-height: 1.12; margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(2.25rem, 6vw, 4.25rem); max-width: 16ch; }
@@ -56,10 +55,10 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 .site-menu {
   position: absolute; top: 100%; right: 0;
   display: grid; width: min(100%, 20rem);
-  background: var(--pine-deep); color: var(--ash);
+  background: var(--bark); color: var(--cream);
 }
 .site-menu a { padding: 1rem var(--gutter) 1rem 1.5rem; font-size: 1.125rem; text-decoration: none; }
-.site-menu a:hover { background: var(--pine); }
+.site-menu a:hover { background: var(--walnut); }
 .site-menu a[aria-current] { box-shadow: inset 5px 0 var(--maple); }
 
 /* Page sections */
@@ -91,18 +90,18 @@ main > .page-title { padding-bottom: clamp(2rem, 4vw, 3rem); }
 
 /* Slideshow */
 main > .slideshow { padding-top: 0; margin-top: -5rem; }
-.slideshow figure { margin: 0; background: var(--pine-deep); color: var(--ash); }
+.slideshow figure { margin: 0; background: var(--bark); color: var(--cream); }
 .slideshow img { aspect-ratio: 4 / 3; max-height: min(65vh, 40rem); object-fit: cover; }
 .slideshow figcaption { padding: .8rem 1.25rem; font-family: var(--slab); }
 .slideshow > .status { padding: 6rem 1.25rem; background: var(--line); max-width: none; color: var(--ink); }
 .slide-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .75rem; }
 .slide-controls button, .viewer-close {
-  min-height: 44px; padding: .4rem 1rem; border: 1px solid var(--pine); background: none;
+  min-height: 44px; padding: .4rem 1rem; border: 1px solid var(--walnut); background: none;
 }
-.slide-controls button:hover, .viewer-close:hover { background: var(--pine); color: var(--ash); }
+.slide-controls button:hover, .viewer-close:hover { background: var(--walnut); color: var(--cream); }
 .slide-controls span { margin-left: auto; color: var(--muted); }
 
-.video { width: 100%; aspect-ratio: 16 / 9; border: 0; background: var(--pine-deep); }
+.video { width: 100%; aspect-ratio: 16 / 9; border: 0; background: var(--bark); }
 
 .contact-list { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.5rem; margin: 0 0 1.75rem; }
 .contact-list dt { color: var(--muted); }
@@ -116,15 +115,15 @@ h2 + .gallery { margin-top: 1.5rem; }
 .tile span { display: block; padding: .6rem 0; font: 600 1.0625rem var(--slab); }
 .tile:hover span { text-decoration: underline; text-underline-offset: .2em; }
 
-.viewer { width: min(92vw, 60rem); max-height: 92vh; padding: 0; border: 0; background: var(--ash); color: var(--ink); }
-.viewer::backdrop { background: rgb(16 39 31 / .85); }
-.viewer img { max-height: 65vh; object-fit: contain; background: var(--pine-deep); }
+.viewer { width: min(92vw, 60rem); max-height: 92vh; padding: 0; border: 0; background: var(--cream); color: var(--ink); }
+.viewer::backdrop { background: rgb(36 22 13 / .85); }
+.viewer img { max-height: 65vh; object-fit: contain; background: var(--bark); }
 .viewer-text { padding: 1.25rem; }
 .viewer-text p { margin: .5rem 0 1rem; }
 
 .site-footer {
   display: flex; justify-content: space-between; gap: 1rem;
-  padding: 1.5rem var(--gutter); background: var(--pine-deep); color: var(--ash);
+  padding: 1.5rem var(--gutter); background: var(--bark); color: var(--cream);
 }
 .site-footer p { margin: 0; }
 
