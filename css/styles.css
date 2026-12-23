@@ -41,7 +41,8 @@ p { margin: 0 0 1rem; max-width: 62ch; }
   padding: .75rem var(--gutter);
   background: var(--pine); color: var(--ash);
 }
-.brand { font: 700 1.25rem var(--slab); text-decoration: none; }
+.brand { display: flex; align-items: center; gap: .9rem; font: 700 1.25rem var(--slab); text-decoration: none; }
+.brand img { width: auto; height: 52px; }
 .menu-button {
   display: grid; gap: 6px; place-content: center;
   width: 44px; height: 44px; padding: 0; border: 0; background: none;
@@ -62,6 +63,9 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 /* Page sections */
 main > section { padding: clamp(2.5rem, 6vw, 5rem) var(--gutter); }
 main > .intro { background: var(--pine); color: var(--ash); padding-bottom: 8rem; }
+.intro { display: grid; gap: 2.5rem 3rem; align-items: center; }
+.intro img { height: auto; max-width: 30rem; }
+@media (min-width: 800px) { .intro { grid-template-columns: 3fr 2fr; } }
 .intro p { margin: 1.25rem 0 1.75rem; font-size: 1.2rem; }
 .page-title p { margin: .75rem 0 0; color: var(--muted); }
 main > .page-title { padding-bottom: 0; }

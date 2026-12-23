@@ -1,4 +1,4 @@
-# The Wood Shop
+# Bark 2 None
 
 A three-page site in plain HTML, CSS and JavaScript. There is no build step.
 
@@ -20,6 +20,11 @@ because browsers block reading `images.json` that way.
 | `description` | Shown in the larger view |
 | `category` | `work` (Our work page) or `machine` (The shop page) |
 | `featured` | `true` puts a `work` photo in the home page slideshow |
+
+## Logo
+
+`images/B2N-logo-final.svg` is the original outline file. `images/logo-light.svg` is a filled, cropped copy
+of it for dark backgrounds, and is the one the site uses.
 
 ## Still to replace
 
