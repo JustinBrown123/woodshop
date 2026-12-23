@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Wood Shop | Handmade furniture and gifts</title>
+  <meta name="description" content="A father and son wood shop making furniture, boards and boxes.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js" defer></script>
+  <script type="module" src="js/slideshow.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">The Wood Shop</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-menu" class="site-menu" aria-label="Main" hidden>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">Our work</a>
+      <a href="shop.html">The shop</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>Built by hand, mostly without the Force</h1>
+      <p>A father and son making furniture, boards and boxes from good timber.</p>
+      <a class="button" href="work.html">See our work</a>
+    </section>
+
+    <section class="slideshow" aria-label="Featured work" data-slideshow>
+      <p class="status">Loading photos…</p>
+    </section>
+
+    <!-- TODO: replace the Star Wars filler -->
+    <section class="columns" id="about">
+      <h2>About us</h2>
+      <div>
+        <p>A long time ago, in a garage far, far away, a father told his son, “I am your father, now hold the other end of this board.” The shop has been running ever since.</p>
+        <p>We trained on Dagobah under a small green master who insisted there is no try, only measure twice and cut once. Our Wookiee handles the heavy lifting and sheds on every wet finish.</p>
+        <p>We no longer accept orders for moon-sized space stations. The last one had a small problem with the ventilation.</p>
+      </div>
+    </section>
+
+    <section class="columns">
+      <h2>In the shop</h2>
+      <!-- Sample video: swap the ID after /embed/ for your own -->
+      <iframe class="video" src="https://www.youtube-nocookie.com/embed/M7lc1UVf-VE" title="Sample shop video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    </section>
+
+    <!-- TODO: replace the sample contact details and Etsy link -->
+    <section class="columns" id="contact">
+      <h2>Contact</h2>
+      <div>
+        <dl class="contact-list">
+          <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+          <dt>Phone</dt><dd><a href="tel:+15555550138">(555) 555-0138</a></dd>
+          <dt>Address</dt><dd>Docking Bay 94, Mos Eisley, Tatooine</dd>
+        </dl>
+        <a class="button" href="https://www.etsy.com/" target="_blank" rel="noopener">Shop on Etsy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>The Wood Shop</p>
+    <p><a href="index.html#contact">Contact</a></p>
+  </footer>
+</body>
+</html>

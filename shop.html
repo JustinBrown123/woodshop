@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The shop | The Wood Shop</title>
+  <meta name="description" content="What we do and the machines we use.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js" defer></script>
+  <script type="module" src="js/gallery.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">The Wood Shop</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-menu" class="site-menu" aria-label="Main" hidden>
+      <a href="index.html">Home</a>
+      <a href="work.html">Our work</a>
+      <a href="shop.html" aria-current="page">The shop</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-title">
+      <h1>The shop</h1>
+      <p>What we do, and the machines that help us do it.</p>
+    </section>
+
+    <!-- TODO: replace the Star Wars filler -->
+    <section class="columns">
+      <h2>What we do</h2>
+      <div>
+        <p>We take on tables, shelves, boxes and the odd escape pod. Every piece starts as rough lumber, traded fairly with the Jawas, who swear it was like that when they found it.</p>
+        <p>From there it is milled, joined, sanded and finished here in the shop. Our protocol droid puts the odds of a perfect dovetail at 3,720 to 1. We never let him near the chisels.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="machines">
+      <h2 id="machines">The machines</h2>
+      <div class="gallery" data-gallery="machine">
+        <p class="status">Loading photos…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>The Wood Shop</p>
+    <p><a href="index.html#contact">Contact</a></p>
+  </footer>
+</body>
+</html>

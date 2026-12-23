@@ -1,0 +1,86 @@
+[
+  {
+    "file": "dining-table.svg",
+    "title": "Dining table",
+    "description": "Seats eight, or one Hutt.",
+    "category": "work",
+    "featured": true
+  },
+  {
+    "file": "cutting-board.svg",
+    "title": "Cutting board",
+    "description": "Maple and walnut. Not rated for lightsabers.",
+    "category": "work",
+    "featured": true
+  },
+  {
+    "file": "bookshelf.svg",
+    "title": "Bookshelf",
+    "description": "Holds the complete Jedi archives, if you stack them.",
+    "category": "work",
+    "featured": true
+  },
+  {
+    "file": "keepsake-box.svg",
+    "title": "Keepsake box",
+    "description": "Dovetailed corners and room for one small droid part.",
+    "category": "work",
+    "featured": true
+  },
+  {
+    "file": "step-stool.svg",
+    "title": "Step stool",
+    "description": "For when you are a little short for a stormtrooper.",
+    "category": "work",
+    "featured": false
+  },
+  {
+    "file": "wall-clock.svg",
+    "title": "Wall clock",
+    "description": "Accurate to within twelve parsecs.",
+    "category": "work",
+    "featured": false
+  },
+  {
+    "file": "serving-tray.svg",
+    "title": "Serving tray",
+    "description": "Carries four mugs of blue milk.",
+    "category": "work",
+    "featured": false
+  },
+  {
+    "file": "bench.svg",
+    "title": "Entry bench",
+    "description": "A good place to take your boots off after Hoth.",
+    "category": "work",
+    "featured": false
+  },
+  {
+    "file": "table-saw.svg",
+    "title": "Table saw",
+    "description": "Cuts straight. Has a bad feeling about nails.",
+    "category": "machine",
+    "featured": false
+  },
+  {
+    "file": "band-saw.svg",
+    "title": "Band saw",
+    "description": "For curves, and for looking busy.",
+    "category": "machine",
+    "featured": false
+  },
+  {
+    "file": "drill-press.svg",
+    "title": "Drill press",
+    "description": "Makes holes about the size of a womp rat, scaled down.",
+    "category": "machine",
+    "featured": false
+  },
+  {
+    "file": "lathe.svg",
+    "title": "Lathe",
+    "description": "Turns bowls, legs and the occasional lightsaber hilt.",
+    "category": "machine",
+    "featured": false
+  }
+]
