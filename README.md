@@ -21,6 +21,11 @@ because browsers block reading `images.json` that way.
 | `category` | `work` (Our work page) or `machine` (The shop page) |
 | `featured` | `true` puts a `work` photo in the home page slideshow |
 
+## Tree to finished piece
+
+The four pictures on the home page are `images/step-1-tree.svg` to `step-4-finished.svg`. To use real photos,
+add them to `images/` and change the file names in the `process` section of `index.html`.
+
 ## Logo
 
 `images/B2N-logo-final.svg` is the original outline file. `images/logo-light.svg` and

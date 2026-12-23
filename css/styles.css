@@ -45,6 +45,7 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 }
 .brand img { width: auto; height: 44px; }
 .menu-button {
+  margin-left: auto;
   display: grid; gap: 6px; place-content: center;
   width: 44px; height: 44px; padding: 0; border: 0; background: none;
 }
@@ -91,7 +92,7 @@ main > .page-title { padding-bottom: clamp(2rem, 4vw, 3rem); }
 /* Slideshow */
 main > .slideshow { padding-top: 0; margin-top: -5rem; }
 .slideshow figure { margin: 0; background: var(--bark); color: var(--cream); }
-.slideshow img { aspect-ratio: 4 / 3; max-height: min(65vh, 40rem); object-fit: cover; }
+.slideshow img { aspect-ratio: 4 / 3; max-height: min(46vh, 27rem); object-fit: cover; }
 .slideshow figcaption { padding: .8rem 1.25rem; font-family: var(--slab); }
 .slideshow > .status { padding: 6rem 1.25rem; background: var(--line); max-width: none; color: var(--ink); }
 .slide-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .75rem; }
@@ -100,6 +101,15 @@ main > .slideshow { padding-top: 0; margin-top: -5rem; }
 }
 .slide-controls button:hover, .viewer-close:hover { background: var(--walnut); color: var(--cream); }
 .slide-controls span { margin-left: auto; color: var(--muted); }
+
+/* Tree to finished piece */
+main > .process { padding-top: 0; }
+.process ol { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.process img { height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.process h3 { margin: .8rem 0 .25rem; font: 700 1.1875rem var(--slab); }
+.process p { margin: 0; color: var(--muted); }
+.process + .columns { border-top: 1px solid var(--line); }
+@media (min-width: 800px) { .process ol { grid-template-columns: repeat(4, 1fr); } }
 
 .video { width: 100%; aspect-ratio: 16 / 9; border: 0; background: var(--bark); }
 
