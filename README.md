@@ -23,8 +23,14 @@ because browsers block reading `images.json` that way.
 
 ## Logo
 
-`images/B2N-logo-final.svg` is the original outline file. `images/logo-light.svg` is a filled, cropped copy
-of it for dark backgrounds, and is the one the site uses.
+`images/B2N-logo-final.svg` is the original outline file. `images/logo-light.svg` and
+`images/logo-dark.svg` are filled, cropped copies for dark and light backgrounds.
+
+## Background photo
+
+`images/tree-rings.jpg` is cropped from a US Forest Service photo,
+[A fallen log end on the Whits Lake Trail](https://commons.wikimedia.org/wiki/File:A_fallen_log_end_on_the_Whits_Lake_Trail_on_the_Hebgen_Lake_Ranger_District_of_the_Custer_Gallatin_National_Forest_in_Montana_(53057644018).jpg)
+(public domain).
 
 ## Still to replace
 

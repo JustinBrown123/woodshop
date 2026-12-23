@@ -6,6 +6,8 @@
   --muted: #52605a;
   --line: #c5cec5;
   --maple: #f0bd57;
+  --bark: #24160d;
+  --header: 4.25rem;
   --slab: Rockwell, "Rockwell Nova", "Roboto Slab", "Sitka Heading", serif;
   --gutter: clamp(1.25rem, 5vw, 4rem);
 }
@@ -36,13 +38,13 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 
 /* Header and hamburger menu */
 .site-header {
-  position: sticky; top: 0; z-index: 10;
+  /* Sits on top of the wood in the first section of each page */
+  position: absolute; inset: 0 0 auto; z-index: 10;
   display: flex; align-items: center; justify-content: space-between;
   padding: .75rem var(--gutter);
-  background: var(--pine); color: var(--ash);
+  color: var(--bark);
 }
-.brand { display: flex; align-items: center; gap: .9rem; font: 700 1.25rem var(--slab); text-decoration: none; }
-.brand img { width: auto; height: 52px; }
+.brand img { width: auto; height: 44px; }
 .menu-button {
   display: grid; gap: 6px; place-content: center;
   width: 44px; height: 44px; padding: 0; border: 0; background: none;
@@ -54,7 +56,7 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 .site-menu {
   position: absolute; top: 100%; right: 0;
   display: grid; width: min(100%, 20rem);
-  background: var(--pine-deep);
+  background: var(--pine-deep); color: var(--ash);
 }
 .site-menu a { padding: 1rem var(--gutter) 1rem 1.5rem; font-size: 1.125rem; text-decoration: none; }
 .site-menu a:hover { background: var(--pine); }
@@ -62,13 +64,21 @@ p { margin: 0 0 1rem; max-width: 62ch; }
 
 /* Page sections */
 main > section { padding: clamp(2.5rem, 6vw, 5rem) var(--gutter); }
-main > .intro { background: var(--pine); color: var(--ash); padding-bottom: 8rem; }
+main > .intro, main > .page-title {
+  /* Pale wash over the photo, so the dark text stays readable */
+  background: linear-gradient(rgb(247 232 206 / .78), rgb(247 232 206 / .78)), #e3cba6 url("../images/tree-rings.jpg") center / cover;
+  color: var(--bark); padding-top: calc(var(--header) + clamp(1.5rem, 4vw, 3rem));
+}
+main > .intro { padding-bottom: 8rem; }
+.intro p { font-weight: 600; }
+.intro .button { background: var(--pine); color: var(--ash); }
+.intro .button:hover { background: var(--pine-deep); }
 .intro { display: grid; gap: 2.5rem 3rem; align-items: center; }
 .intro img { height: auto; max-width: 30rem; }
 @media (min-width: 800px) { .intro { grid-template-columns: 3fr 2fr; } }
 .intro p { margin: 1.25rem 0 1.75rem; font-size: 1.2rem; }
-.page-title p { margin: .75rem 0 0; color: var(--muted); }
-main > .page-title { padding-bottom: 0; }
+.page-title p { margin: .75rem 0 0; font-weight: 600; }
+main > .page-title { padding-bottom: clamp(2rem, 4vw, 3rem); }
 .columns { display: grid; gap: 1.5rem 3rem; }
 .columns + .columns { border-top: 1px solid var(--line); }
 @media (min-width: 800px) { .columns { grid-template-columns: 1fr 2fr; } }
